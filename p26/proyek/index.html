@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Daftar Materi (via API)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 820px;
+      margin: 2rem auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 1rem;
+    }
+
+    th,
+    td {
+      border: 1px solid #999;
+      padding: .4rem .6rem;
+      text-align: left;
+    }
+
+    th {
+      background: #eee;
+    }
+
+    #status {
+      min-height: 1.4em;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Daftar Materi (via API)</h2>
+  <p>
+    <input id="token" type="password" placeholder="Token API">
+    <button id="pakai">Pakai token</button>
+  </p>
+  <p id="status"></p>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Urutan</th>
+        <th>Judul</th>
+        <th>Kategori</th>
+      </tr>
+    </thead>
+    <tbody id="isi"></tbody>
+  </table>
+  <script type="module" src="app.js"></script>
+</body>
+
+</html>

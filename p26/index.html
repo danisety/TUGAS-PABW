@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Data Mahasiswa (via API)</title>
+</head>
+
+<body>
+    <h2>Data Mahasiswa (via API)</h2>
+    <p>
+        <input id="token" type="password" placeholder="Token API">
+        <button id="pakai">Pakai token</button>
+    </p>
+    <form id="form">
+        <input type="hidden" name="id">
+        <input name="nama" placeholder="Nama">
+        <input name="nim" placeholder="NIM (8 digit)">
+        <input name="email" placeholder="E-mail">
+        <button>Simpan</button>
+    </form>
+    <p id="status"></p>
+    <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>NIM</th>
+                <th>E-mail</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="isi"></tbody>
+    </table>
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
